@@ -27,8 +27,7 @@ A modern and fully responsive **Food Delivery Website** built using **HTML5** an
 
 ## 🚀 Live Demo
 
-🌐 **Live Website:**  
-*(Add your GitHub Pages, Vercel, or Netlify deployment link here.)*
+🌐 **Live Website:** https://maziaramzan80.github.io/Food-Webpage-Design-using-HTML-CSS/
 
 ## 📚 What I Learned
 
